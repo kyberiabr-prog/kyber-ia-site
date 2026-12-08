@@ -4,7 +4,6 @@
 
 .lista-artigos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 24px;
 }
 
@@ -16,8 +15,11 @@
 }
 
 .artigo-card a {
-  display: block;
-  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, clamp(84px, 27vw, 220px)) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 3vw, 24px);
+  padding: clamp(12px, 2vw, 20px);
   color: #334155;
   text-decoration: none;
 }
@@ -38,8 +40,12 @@
   height: auto;
 }
 
+.artigo-card img {
+  border-radius: 8px;
+}
+
 .artigo-card-conteudo {
-  padding: 22px;
+  overflow-wrap: anywhere;
 }
 
 .artigo-meta {
@@ -51,7 +57,7 @@
 .artigo-card h2 {
   margin: 0 0 10px;
   color: #701474;
-  font-size: 1.25rem;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
 }
 
 .artigo-card-conteudo p:last-child {
@@ -80,7 +86,9 @@
 }
 
 .artigo-imagem {
-  margin: 0;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
   overflow: hidden;
   border-radius: 14px;
 }
@@ -92,6 +100,12 @@
 .artigo-imagem a:focus-visible {
   outline: 3px solid #701474;
   outline-offset: -3px;
+}
+
+@media (max-width: 480px) {
+  .artigo-card-conteudo p:last-child {
+    font-size: 0.875rem;
+  }
 }
 
 .artigo-texto {
