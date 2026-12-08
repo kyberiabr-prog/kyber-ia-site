@@ -1,0 +1,120 @@
+.artigos {
+  padding-top: 24px;
+}
+
+.lista-artigos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}
+
+.artigo-card {
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.artigo-card a {
+  display: block;
+  height: 100%;
+  color: #334155;
+  text-decoration: none;
+}
+
+.artigo-card a:focus-visible {
+  outline: 3px solid #701474;
+  outline-offset: -3px;
+}
+
+.artigo-card a:hover h2 {
+  text-decoration: underline;
+}
+
+.artigo-card img,
+.artigo-imagem img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.artigo-card-conteudo {
+  padding: 22px;
+}
+
+.artigo-meta {
+  margin: 0 0 10px;
+  color: #475569;
+  font-size: 0.875rem;
+}
+
+.artigo-card h2 {
+  margin: 0 0 10px;
+  color: #701474;
+  font-size: 1.25rem;
+}
+
+.artigo-card-conteudo p:last-child {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.artigo-voltar {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #701474;
+  font-weight: 600;
+}
+
+.artigo-leitura h1 {
+  margin: 0;
+  font-size: clamp(1.85rem, 5vw, 3.25rem);
+  line-height: 1.12;
+}
+
+.artigo-intro {
+  margin: 16px 0 28px;
+  color: #475569;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+.artigo-imagem {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.artigo-imagem a {
+  display: block;
+}
+
+.artigo-imagem a:focus-visible {
+  outline: 3px solid #701474;
+  outline-offset: -3px;
+}
+
+.artigo-texto {
+  max-width: 72ch;
+  margin-top: 32px;
+  color: #334155;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.artigo-texto a {
+  color: #701474;
+  text-decoration: underline;
+}
+
+.artigo-texto pre {
+  overflow-x: auto;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f1f5f9;
+}
+
+.artigo-texto img {
+  max-width: 100%;
+  height: auto;
+}
