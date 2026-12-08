@@ -72,6 +72,10 @@
   font-weight: 600;
 }
 
+.artigo-leitura > .container {
+  max-width: 760px;
+}
+
 .artigo-leitura h1 {
   margin: 0;
   font-size: clamp(1.85rem, 5vw, 3.25rem);
@@ -87,8 +91,7 @@
 
 .artigo-imagem {
   width: 100%;
-  max-width: 760px;
-  margin: 0 auto;
+  margin: 0;
   overflow: hidden;
   border-radius: 14px;
 }
@@ -109,7 +112,6 @@
 }
 
 .artigo-texto {
-  max-width: 72ch;
   margin-top: 32px;
   color: #334155;
   line-height: 1.75;
